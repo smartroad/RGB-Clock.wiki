@@ -36,3 +36,12 @@ You can wire up each digit now (useful for testing) or wait until the whole thin
 ## Wiring Display
 
 ![](images/rear-wiring.jpg)
+
+Connect segments together:
+![](images/wiring01.png)
+
+Connect digits together:
+![](images/wiring02.png)
+
+Connect controller to first digit:
+![](images/wiring03.png)
