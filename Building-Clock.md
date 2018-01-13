@@ -32,3 +32,7 @@ You can wire up each digit now (useful for testing) or wait until the whole thin
 ![](images/exploded-leds.png)
 
 ![](images/exploded-complete.png)
+
+## Wiring Display
+
+![](images/rear-wiring.jpg)
