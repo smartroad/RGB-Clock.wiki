@@ -24,3 +24,11 @@ You can wire up each digit now (useful for testing) or wait until the whole thin
 
 ## Exploded View
 ![](images/exploded.png)
+
+![](images/exploded-lines.png)
+
+![](uploads/exploded-rear-supports.png)
+
+![](images/exploded-leds/png)
+
+![](images/exploded-complete.png)
