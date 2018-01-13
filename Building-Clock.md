@@ -32,7 +32,7 @@ You can wire up each digit now (useful for testing) or wait until the whole thin
 ![](images/exploded-leds.png)
 ### LED Layout
 Ensure when the data in and out for the segments is correct:
-![](images/led_order.png)
+![](images/led-order.png)
 
 ![](images/exploded-complete.png)
 
