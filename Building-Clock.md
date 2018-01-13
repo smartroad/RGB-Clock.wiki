@@ -22,3 +22,5 @@ You can wire up each digit now (useful for testing) or wait until the whole thin
 ## Building the Circuit
 
 
+## Exploded View
+![](/images/exploded.png)
