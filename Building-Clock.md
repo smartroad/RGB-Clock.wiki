@@ -20,7 +20,7 @@ You can wire up each digit now (useful for testing) or wait until the whole thin
 
 
 ## Building the Circuit
-
+![Circuit](https://raw.githubusercontent.com/smartroad/RGB-Clock/master/Circuit/RGB%20Clock%20Circuit.png)
 
 ## Exploded View
 ![](images/exploded.png)
