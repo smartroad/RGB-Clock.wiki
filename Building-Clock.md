@@ -18,10 +18,6 @@ Cut out the length of LED strip you need. My LED strip was 30 LEDs/meter so I cu
 
 You can wire up each digit now (useful for testing) or wait until the whole thing is built.
 
-
-## Building the Circuit
-![Circuit](https://raw.githubusercontent.com/smartroad/RGB-Clock/master/Circuit/RGB%20Clock%20Circuit.png)
-
 ## Exploded View
 ![](images/exploded.png)
 
@@ -48,3 +44,6 @@ Connect digits together:
 
 Connect controller to first digit:
 ![](images/wiring03.png)
+
+## Building the Circuit
+![Circuit](https://raw.githubusercontent.com/smartroad/RGB-Clock/master/Circuit/RGB%20Clock%20Circuit.png)
