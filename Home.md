@@ -6,11 +6,13 @@ On the front of the control panel there are 3 buttons and below a light sensor. 
 ## Clock Mode
 While the clock is running a short press on the buttons will change the colours of the hour/minute digits and the central colon. The digits cycle with:
 
-[Red, Orange, Yellow, Green, Cyan, Blue, Purple, Magenta, Harlequin, cycle and white]
+`Red, Orange, Yellow, Green, Cyan, Blue, Purple, Magenta, Harlequin, colour cycle and white`
 
 while the colon cycles only the colours (including white)
 
-The harlequin sets each segment in the digit to a colour and will then cycle each through the rainbow. Cycle changes the colour through the rainbow of all the segments in unison.
+**Make sure your power supply can provide enough power for all the LEDs especially when white. Each LED will need 0.06A so plan accordingly**
+
+The harlequin sets each segment in the digit to a colour and will then cycle each through the rainbow. Colour cycle changes the colour through the rainbow of all the segments in unison.
 
 The settings will be stored in EEPROM 5 seconds after the last button press, to reduce EEPROM wear. The display flashes as it is written.
 
