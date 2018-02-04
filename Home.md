@@ -32,6 +32,8 @@ This mode will allow the setting of the display timer – what time the display 
 
 Short pressing the set button will change between setting the ON and OFF times, while pressing the hour button will change the time for the current setting.
 
+If the on and off times are both set to the same value the display will stay on **except** when they are both set to midnight (00). When set to that time, this display will stay off consantly and only come on if the light level is set using the AUTO mode.
+
 Pressing the minute button cycles through the override levels. The display will change to “AUT” and then display a number between 0 to 3.
 
 0 = no override – display will remain off when between the off and on times
